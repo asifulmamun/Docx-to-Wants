@@ -1,3 +1,8 @@
 docs/**/*
 output/**/*
 final/**/*
+
+# Project documentation lives in docs/ too. Keep the input .docx files
+# ignored, but track the Markdown docs (and the folders that hold them).
+!docs/**/
+!docs/**/*.md
